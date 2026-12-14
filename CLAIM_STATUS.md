@@ -14,5 +14,5 @@
 
 ## Census note
 
-Live `user:beyond-repair` search total_count as of 2026-11-25: **89** (public_repos reported ~84; search includes all accessible).
+Live `user:beyond-repair` search total_count as of 2026-12-13: **91** (public_repos reported ~84; search includes all accessible).
 Profile `public_repos` may differ; search list is inventory authority for sweeps.
